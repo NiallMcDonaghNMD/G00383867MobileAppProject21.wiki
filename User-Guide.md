@@ -1,6 +1,6 @@
 Welcome to the G00383867MobileAppProject21 wiki!
 
-Initially when the app is ran you will be at the home page.
+Upon startup you are brought to the home page where you can select several different options. Going to the movie page to see a list of movies, the provinces page to see the provinces of Ireland and to set your status.
 
-![](https://gyazo.com/b60f84da0ee2742aa1550ac1d9a99325)
-
+There is also an option to enable your flashlight on your mobile device.
+![a](https://github.com/NiallMcDonaghNMD/G00383867MobileAppProject21/blob/main/src/images/Home%20page.PNG)
